@@ -2,6 +2,6 @@
 
 ### `Name:` Sai Sampath Kumar Raigiri
 
-###`Course:` Big Data Applications and Analytics
+### `Course:` Big Data Applications and Analytics
 
 ### `Email id:` srtwr@mail.umkc.edu
