@@ -32,35 +32,35 @@ The main purpose of the assignment is to download the data set from the provided
 
 ## **OUTPUT:**
 
-## **1. The output of images:**
+### **1. The output of images:**
 
-## CUP FILTERED OUTPUT:
+### CUP FILTERED OUTPUT:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/CUP%20FILTERED%20DATA.PNG)
 
-## GUITAR FILTERED OUTPUT:
+### GUITAR FILTERED OUTPUT:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/GUITAR%20FILTERED%20DATA.PNG)
 
-## LAMP FILTERED OUTPUT:
+### LAMP FILTERED OUTPUT:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/LAMP%20FILTERED%20DATA.PNG)
 
-## **2. STATISTIC:**
+### **2. STATISTIC:**
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/Statistics.png)
 
-## **3. SIFT EXTRACTION:**
+### **3. SIFT EXTRACTION:**
 
-## CUP SIFT EXTRECTION:
+### CUP SIFT EXTRECTION:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/Cup.png)
 
-## GUITAR SIFT EXTRACTION:
+### GUITAR SIFT EXTRACTION:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/guitar.png)
 
-## LAMP SIFT EXTRACTION:
+### LAMP SIFT EXTRACTION:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/Lamp.png)
 
