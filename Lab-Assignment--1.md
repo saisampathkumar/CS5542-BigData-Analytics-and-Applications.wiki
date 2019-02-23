@@ -22,7 +22,7 @@ The main purpose of the assignment is to download the data set from the provided
 
 1. Required Images: I have selected CUP, GUITAR and LAMP as the main objects which have to separate from the downloaded data set.
 
-2. SIFT extraction on the downloaded images
+2. SIFT extraction on the filtered images
 
 ## CODE:
 
