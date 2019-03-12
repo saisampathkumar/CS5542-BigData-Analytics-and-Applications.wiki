@@ -30,3 +30,34 @@ The main purpose of the assignment is to Generate captions on the images which w
 
 ### Python Code:
 
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/CODE%201.PNG)
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/CODE%202.PNG)
+
+## INPUT DATA:
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Input%20Data.PNG)
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/INPUT%20DATA%202.PNG)
+
+## OUTPUT:
+Bellow are the images of the output of the caption 
+### Beam Search k=3
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Output%201.PNG)
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Output2.PNG)
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Output3.PNG)
+
+### Beam Search k=4
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Output%204.PNG)
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Output%205.PNG)
+
+## REFERENCE:
+
+https://umkc.app.box.com/s/guu7o0iy5l9cp8ee9kamfi01bnjzb0jt
+
+
