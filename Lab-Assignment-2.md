@@ -30,9 +30,17 @@ The main purpose of the assignment is to Generate captions on the images which w
 
 ### Python Code:
 
+Bellow is the picture of the python code used to generate the captions for each image data which I have provided.
+
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/CODE%201.PNG)
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/CODE%202.PNG)
+
+### ACCURACY CODE:
+
+Below is the picture of the accuracy code to calculate the accuracy in BLUE and ROUGE
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/ACCURACY%20CODE.PNG)
 
 ## INPUT DATA:
 
@@ -41,7 +49,7 @@ The main purpose of the assignment is to Generate captions on the images which w
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/INPUT%20DATA%202.PNG)
 
 ## OUTPUT:
-Bellow are the images of the output of the caption 
+Below are the images of the output of the caption 
 ### Beam Search k=3
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Output%201.PNG)
@@ -55,6 +63,10 @@ Bellow are the images of the output of the caption
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Output%204.PNG)
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Output%205.PNG)
+
+## CONCLUSION:
+
+How to generate captions for each image based on the image using the SHOW and TELL model caption generator.   
 
 ## REFERENCE:
 
