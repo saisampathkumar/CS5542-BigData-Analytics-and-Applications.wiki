@@ -66,7 +66,7 @@ Below are the images of the output of the caption
 
 ## CONCLUSION:
 
-How to generate captions for each image based on the image using the SHOW and TELL model caption generator.   
+How to generate captions for each image based on the image using the SHOW and TELL model caption generator and to calculate the accuracy in BLUE and ROUGE.   
 
 ## REFERENCE:
 
