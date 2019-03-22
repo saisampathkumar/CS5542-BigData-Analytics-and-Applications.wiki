@@ -1,5 +1,3 @@
-# In Class Programming 8
-
 **Name**: Sai Sampath Kumar Raigiri
 
 **Mail Id**: srtwr@mail.umkc.edu
