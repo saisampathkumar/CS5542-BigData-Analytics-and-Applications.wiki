@@ -40,35 +40,35 @@ The objective is to create Image Caption Generator using show and tell model
 
 ## Model Training
 
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Model-code.PNG)
 
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Model-1.PNG)
 
-### Caption generator
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Model-2.PNG)
 
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/caption_generator_2.png)
+## Caption generator
 
-### Evaluation
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Caption%20generator%20code_1.PNG)
 
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/evaluation_2.png)
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Caption%20generator%20code_2.PNG)
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Caption%20generator.PNG)
+
+## BLEU score
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/blue_code.PNG)
 
 # Data Analytics based on Unsupervised Learning
 
-- Code
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/kmeans-code.PNG)
 
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/kmeans_1.png)
-
-- Output
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/kmeans_2.png)
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/kmeans_3.png)
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/kmeans-output.PNG)
 
 ## References:
 
-* Show and Tell Model Tutorial PPT : https://umkc.box.com/s/d64c1wkij58xbw7xsrvvmsc7nr4h68ow
-* Show and Tell Model Source Code : https://umkc.box.com/s/6oxwvogjtbr6pvdvbhohon2twp4fv3r6
-* SciKit Learn ML-Clustering Algorithms : 
-https://scikit-learn.org/stable/modules/clustering.html
-* Example of Clustering Usage : 
-http://tweettopicexplorer.neoformix.com/#n=NYTimes
+* https://umkc.box.com/s/d64c1wkij58xbw7xsrvvmsc7nr4h68ow
+* https://umkc.box.com/s/6oxwvogjtbr6pvdvbhohon2twp4fv3r6
+* https://scikit-learn.org/stable/modules/clustering.html
+* http://tweettopicexplorer.neoformix.com/#n=NYTimes
 
 
