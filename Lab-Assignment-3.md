@@ -1,4 +1,4 @@
-# Lab Assignment 2:
+# Lab Assignment 3:
 
 ### **Name**: Sai Sampath Kumar Raigiri
 
