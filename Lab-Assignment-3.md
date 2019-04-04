@@ -32,6 +32,8 @@ The objective is to create Image Caption Generator using show and tell model
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/extract%20features%20code.PNG)
 
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Capture.PNG)
+
 ## Generate Descriptions
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Description_code.PNG)
@@ -57,6 +59,8 @@ The objective is to create Image Caption Generator using show and tell model
 ## BLEU score
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/blue_code.PNG)
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/BLUE.PNG)
 
 # Data Analytics based on Unsupervised Learning
 
