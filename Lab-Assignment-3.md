@@ -16,61 +16,31 @@
 
 ## Assignment Objective:
 
+The objective is to create Image Caption Generator using show and tell model
 
-Creating our own Show and Tell Model on the flicker8k dataset and data Analytics based on Unsupervised Learning
-
-
-## Approach:
- - Extracted the feature on the whole dataset
- - Generated the description from the tokens dataset
- - Trained the model on train dataset
- - Generate the new captions on train data
- - Evaluate the model train and test data
- - K-Means Clustering the dataset ( Data Analytics based on Unsupervised Learning )
-
-## Dataset explanation:
-
-Downloaded the Flicker8k dataset and randomly pooled out 1011 images along with tokens, further it is divided into testing and training data of 308 and 705 respectively.
+## Steps:
+ - Firstly extracted the feature from the whole dataset
+ - Run description generating a model to create the vocabulary
+ - Using training set, trained the show and tell the model
+ - Again created the new captions for the dataset
+ - BLEU scores generated using the train and test tokens
+ - K means clustering the captions and finding the nearest cluster.
 
 # Image Caption Generator
 
-### Feature extraction
+## Feature extraction
 
-- Code
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/extract%20features%20code.PNG)
 
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/extractfeatures_1.png)
+## Generate Descriptions
 
-- Output
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Description_code.PNG)
 
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/feature_extraction_3.png)
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Description.PNG)
 
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/feature_extraction_2.png)
+## Model Training
 
-### Generate Descriptions
 
-- Code
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/descriptions_1.1.png)
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/descriptions_1.2.png)
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/descriptions_1.3.png)
-
-- Output
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/descriptions_2.png)
-
-### Model Training
-
-- Code
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/model_train_1.1.png)
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/model_train_1.2.png)
-
-- Output
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/model_train_2.png)
 
 ### Caption generator
 
