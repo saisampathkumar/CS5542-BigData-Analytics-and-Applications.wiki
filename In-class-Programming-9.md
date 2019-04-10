@@ -2,9 +2,10 @@
 
 ## latent space:
 
-### hyperparameter:
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/latent%20space.PNG)
 
-* learning_rate=0.005
+### Hyperparameter:
+
 * training_epochs=20
 * Batch Size =100
 
@@ -24,8 +25,10 @@
 
 ## 2D latent space:
 
-### hyperparameter:
-* learning_rate=0.005
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/latent%20space%20in%202d.PNG)
+
+### Hyperparameter:
+
 * training_epochs=20
 * Batch Size =5000
 
@@ -40,3 +43,21 @@
 **_Decoder_**:
 1. Hidden layer: 400
 2. Hidden layer: 600
+
+## EXECUTION:
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/Execution.PNG)
+
+## OUTPUT:
+
+### RECONSTRUCTION:
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/reconstruction.png)
+
+### GENERATION:
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/generation.png)
+
+### PLOTTING:
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/plot.png)
