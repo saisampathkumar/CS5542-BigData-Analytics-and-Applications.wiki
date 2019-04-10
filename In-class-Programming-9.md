@@ -61,3 +61,7 @@
 ### PLOTTING:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/plot.png)
+
+### RECONSTRUCTION LOSS:
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/reconstruction_loss.png)
