@@ -48,6 +48,10 @@
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/Execution.PNG)
 
+## Reconstruction Loss:
+
+![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/reconstruction_loss_CODE.png)
+
 ## OUTPUT:
 
 ### RECONSTRUCTION:
