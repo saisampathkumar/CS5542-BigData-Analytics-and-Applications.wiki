@@ -1,6 +1,6 @@
 # Variational Autoencoder:
 
-## latent space:
+## Latent space:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/latent%20space.PNG)
 
@@ -44,7 +44,7 @@
 1. Hidden layer: 400
 2. Hidden layer: 600
 
-## EXECUTION:
+## Execution:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/Execution.PNG)
 
@@ -52,20 +52,20 @@
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/reconstruction_loss_CODE.png)
 
-## OUTPUT:
+## Output:
 
-### RECONSTRUCTION:
+### Reconstruction:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/reconstruction.png)
 
-### GENERATION:
+### Generation:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/generation.png)
 
-### PLOTTING:
+### Plotting:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/plot.png)
 
-### RECONSTRUCTION LOSS:
+### Reconstruction Loss:
 
 ![](https://github.com/saisampathkumar/CS5542-BigData-Analytics-and-Applications/blob/master/ICP9/Documentation/reconstruction_loss.png)
